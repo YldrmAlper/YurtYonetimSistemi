@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erkek Yurdu Yönetim Sistemi</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- App Container -->
+    <div id="app">
+        <!-- Content will be injected here by app.js -->
+        <div class="d-flex justify-content-center align-items-center vh-100">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Yükleniyor...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modals Container (Dynamic or Static) -->
+    <div id="modals-container"></div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Services -->
+    <script src="js/apiService.js"></script>
+
+    <!-- Components -->
+    <script src="js/components/Modal.js"></script>
+    <script src="js/components/Sidebar.js"></script>
+
+    <!-- Modals -->
+    <script src="js/components/modals/AddStudentModal.js"></script>
+    <script src="js/components/modals/ChangePasswordModal.js"></script>
+    <script src="js/components/modals/DeleteStudentModal.js"></script>
+    <script src="js/components/modals/UpdateStudentInfoModal.js"></script>
+    <script src="js/components/modals/UpdateDebtModal.js"></script>
+    <script src="js/components/modals/DeleteRoomModal.js"></script>
+    <script src="js/components/modals/AddRoomModal.js"></script>
+    <script src="js/components/modals/StudentChangeSelfPasswordModal.js"></script>
+    <script src="js/components/modals/PermissionDetailModal.js"></script>
+
+    <!-- Sections (Admin) -->
+    <script src="js/sections/admin/AdminHomeSection.js"></script>
+    <script src="js/sections/admin/AdminStudentsSection.js"></script>
+    <script src="js/sections/admin/AdminRoomsSection.js"></script>
+    <script src="js/sections/admin/AdminPermissionsSection.js"></script>
+    <script src="js/sections/admin/AdminPaymentsSection.js"></script>
+
+    <!-- Sections (Student) -->
+    <script src="js/sections/student/StudentHomeSection.js"></script>
+    <script src="js/sections/student/StudentRoomSection.js"></script>
+    <script src="js/sections/student/StudentPaymentsSection.js"></script>
+    <script src="js/sections/student/StudentPermissionsSection.js"></script>
+
+    <!-- Views -->
+    <script src="js/views/LoginView.js"></script>
+    <script src="js/views/AdminDashboard.js"></script>
+    <script src="js/views/StudentDashboard.js"></script>
+
+    <!-- Main App -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>
